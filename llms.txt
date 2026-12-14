@@ -1,0 +1,7 @@
+# Where to Find Licensed Labour Hire Staffing in Sydney
+
+> A practical guide to finding licensed labour hire staffing in Sydney: where to search, how to check licensing, insurance and worker screening, which industries use labour hire, and what to ask a provider.
+
+## Page
+
+- [Where to Find Licensed Labour Hire Staffing in Sydney](https://licensed-labour-hire-sydney.streamlit.app/): Covers what licensed labour hire means, where to start, how to assess a provider, industries, questions to ask, local knowledge, and common mistakes.

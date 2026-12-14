@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://licensed-labour-hire-sydney.streamlit.app/app/static/sitemap.xml
